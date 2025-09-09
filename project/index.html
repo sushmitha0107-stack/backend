@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body{
+            background-color:#f9f9f9 ;
+            color: #333;
+        }
+        .navbar{
+          display: flex;
+          flex-wrap: wrap;
+          justify-content: space-between ;
+          align-items: center;
+          border-radius: 20px 20px 0px 0px;
+          background-color: #111;
+          color: #fff;
+          padding: 1rem 2rem;
+          position: sticky;
+          z-index: 1000;
+          top: 0;
+
+        }
+        .logo{
+          font-size: 1.5rem;
+          font-weight: bold;
+          color: #f3622d;
+        }
+        .nav-link{
+          display: flex;
+          flex-wrap: wrap;
+          list-style: none;
+          gap: 1.2rem;
+        }
+        .nav-link a{
+          text-decoration: none;
+          padding: 0.4rem 0.8rem;
+          color: #fff;
+          border-radius: 4px;
+        }
+        .nav-link a:hover{
+          background: #fe7300;
+          color: #111;
+        }
+        .nav-icon{
+          display: flex;
+          flex-wrap: wrap;
+          align-items: center;
+          gap: 15px ;
+          margin-top: 0.5rem;
+        }
+        .search-bar{
+          padding: 6px 10px;
+          border-radius: 4px;
+          border: none;
+        }
+        .btn{
+          background: #ff5e0d;
+          padding: 6px 10px;
+          text-decoration: none;
+          border-radius: 4px;
+          transition: 0.3s;
+
+        }
+        .btn:hover{
+          background: #7a2900;
+        }
+        .banner{
+          height: 90vh;
+          background: url("shop.jpg") no-repeat center center/cover;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          padding: 20px;
+          color: #f9f9f9;
+        }
+        .banner-div{
+          background-color: rgba(0,0,0,0.5);
+          backdrop-filter: blur(20px);
+          padding: 30px;
+          border-radius: 20px;
+          transition: 0.3s;
+
+
+        }
+        .banner-div:hover{
+          transform: translateY(-10px);
+        }
+        .banner-div h1{
+          font-size:2.5rem ;
+          margin-bottom: 10px;
+
+
+
+        }
+        .banner-btn{
+          font-size: 1rem;
+          padding: 10px 30px;
+        }
+        footer{
+          background: #111;
+          border-radius: 0px 0px 20px 20px;
+          padding: 20px 50px;
+          color: #f9f9f9;
+
+        }
+        .fotter-content{
+          display: flex;
+          justify-content: center;
+          align-items: center;
+
+        }
+    </style>
+</head>
+<body>
+    <header class="navbar">
+      <div class="logo">
+        Ecom shopping
+      </div>
+      <nav>
+        <ul class="nav-link">
+            <li><a href="">home </a></li>
+            <li><a href="">products</a> </li>
+            <li><a href="">about</a></li>
+            <li><a href="">contact</a> </li>
+        </ul>
+      </nav>
+      <div class="nav-icon">
+        <input type="text"placeholder="searech products..    🔍" class="search-bar">
+        <a href="" class="btn">login </a>
+        <a href="" class="cart-icon">🛒</a>
+      </div>
+     
+    </header>
+    <section class="banner">
+      <div class="banner-div">
+      <h1>welcome to our website</h1>
+      <p>do shopping or die</p>
+      <a href=""  class="btn banner-btn">start shopping</a>
+      </div>
+    </section> 
+    <footer class="fotter-content">
+      <p>&copy; ecom shopping 2025. all rights reserved</p>
+      </footer>
+</body>
+</html>
